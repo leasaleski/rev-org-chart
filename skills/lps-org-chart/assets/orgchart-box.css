@@ -1,0 +1,59 @@
+.ocx{display:flex;flex-direction:column;gap:18px}
+.ocx-out{display:flex;flex-direction:column;gap:18px}
+.ocx h4{font-size:12.5px;line-height:18px;color:var(--s500);margin:0 0 2px}
+.ocx ul,.ocx ol{margin:0;padding-left:18px}
+.ocx a{color:inherit;text-decoration:none;border-bottom:1px dotted var(--s400)}
+.ocx a:hover{color:var(--g700)}
+.ocform{display:flex;gap:8px;flex-wrap:wrap}
+.ocform input{flex:1 1 220px;min-width:0;min-height:40px;border:1px solid var(--s300);border-radius:6px;padding:8px 12px;font-size:15px}
+.ocx .btn{min-height:32px}
+.ocx .btn.primary{min-height:40px}
+.ocx .btn[aria-pressed=true]{background:var(--g100);border-color:var(--g500);color:var(--g800)}
+.ocx .examples button{padding:4px 12px}
+.ocx .examples button:hover{border-color:var(--g500);color:var(--g700)}
+.ocx-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.ocx-sum{display:flex;flex-direction:column;gap:8px}
+.ocx-acct{border-left:2px solid var(--g500);padding-left:12px}
+.ocx-start{margin-top:6px!important;display:flex;flex-direction:column;gap:8px}
+.ocx-start b{font-weight:500;color:var(--s800)}
+.ocx-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ocx-bar input{flex:0 1 260px;min-width:0;min-height:32px;border:1px solid var(--s300);border-radius:6px;padding:4px 10px}
+.ocx-tree{display:flex;flex-direction:column;align-items:center;border:1px solid var(--s100);border-radius:6px;background:var(--s50);padding:20px 16px}
+.ocx-row{width:min(340px,100%)}
+.ocx-v{width:2px;height:18px;background:var(--s300)}
+.ocx-cap{margin-bottom:8px}
+.ocx-kids{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;width:100%;align-items:start;border-top:2px solid var(--s300);padding-top:12px}
+.ocx-off{width:100%;margin-top:12px;color:var(--s600)}
+.ocx-off summary{cursor:pointer;font-size:12.5px;padding:6px 0}
+.ocx-n{border:1px solid var(--s200);border-radius:6px;background:var(--white);overflow-wrap:anywhere}
+.ocx-n>summary{list-style:none;cursor:pointer;padding:9px 12px;display:flex;flex-direction:column;gap:1px}
+.ocx-n>summary::-webkit-details-marker{display:none}
+.ocx-n>summary:hover{background:var(--s50)}
+.ocx-n[open]{border-color:var(--g500)}
+.ocx-n b{font-weight:500;color:var(--s800)}
+.ocx-n.me{border:2px solid var(--g600);background:var(--g50)}
+.ocx-n.me>summary:hover{background:var(--g100)}
+.ocx-ti{color:var(--s700);font-size:13.5px;line-height:19px}
+.ocx-pills{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.ocx-pill{border-radius:4px;padding:0 7px;font-size:12px;line-height:20px;font-weight:500;background:var(--s100);color:var(--s600)}
+.ocx-pill.r0{background:var(--g700);color:var(--white)}
+.ocx-pill.r1{background:var(--g100);color:var(--g800)}
+.ocx-pill.new{background:var(--amber-bg);color:var(--amber)}
+.ocx-pill.met{background:var(--white);color:var(--g800);box-shadow:inset 0 0 0 1px var(--g500)}
+.ocx-more{border-top:1px solid var(--s100);padding:10px 12px;display:flex;flex-direction:column;gap:10px;font-size:13.5px;line-height:20px}
+.ocx-line{color:var(--s700);margin-bottom:6px}
+.ocx-lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:14px;align-items:start}
+.ocx-lh{padding:12px 14px;border-bottom:1px solid var(--s100);display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
+.ocx-lh h3{flex:1 1 auto}
+.ocx-play{flex:1 1 100%;color:var(--s600);font-size:13px;line-height:19px}
+.ocx-lb{padding:12px;display:flex;flex-direction:column;gap:8px}
+.ocx-extra{display:flex;flex-direction:column;gap:8px}
+.ocx-work{border-top:1px solid var(--s100);padding-top:10px;font-size:13px;line-height:19px}
+.ocx-work li{margin-bottom:4px}
+.ocx-cmd{margin-top:8px}
+.ocx-cmd code{font-family:var(--mono);font-size:12.5px;background:var(--s50);border:1px solid var(--s200);border-radius:4px;padding:3px 8px;overflow-wrap:anywhere}
+.ocx-wait{display:flex;gap:10px;align-items:center}
+.ocx-spin{width:14px;height:14px;border:2px solid var(--g200);border-top-color:var(--g600);border-radius:50%;animation:ocxs .8s linear infinite}
+@keyframes ocxs{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.ocx-spin{animation:none}}
+@media (max-width:760px){.ocx-top{grid-template-columns:minmax(0,1fr)}.ocx-kids{grid-template-columns:minmax(0,1fr)}}

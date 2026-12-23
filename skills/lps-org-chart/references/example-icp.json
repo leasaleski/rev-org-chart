@@ -1,0 +1,46 @@
+{
+  "example": true,
+  "company": "Tidewater Schedules",
+  "website": "tidewater.example",
+  "prepared_for": "Example",
+  "connector": "Sumble",
+  "icp_sources": ["Made-up company, for the format only"],
+  "jobs_query": "job_function IN ('Data Engineer','Data Analyst')",
+  "lanes": [
+    {
+      "id": "data",
+      "label": "Data platform",
+      "icp": "Primary buyer: data platform leaders running their own schedulers",
+      "play": "Pipelines that fix themselves overnight",
+      "why": "This team gets woken up when a pipeline breaks.",
+      "search": "Head, director or VP of data engineering or data platform; data engineering managers",
+      "titles": ["data engineering", "data engineer", "data platform", "data infrastructure"],
+      "match_functions": ["Data Engineer"],
+      "functions": ["Data Engineer"],
+      "uncover": [
+        "How often a failed pipeline at {company} wakes someone up",
+        "Who maintains the scheduler today"
+      ],
+      "intro": "Hi {first}, data teams often tell us the scheduler takes more care than the pipelines do. Tidewater retries and repairs failed runs before anyone is paged. How much of your team's week goes on reruns at {company}?"
+    },
+    {
+      "id": "analytics",
+      "label": "Analytics",
+      "icp": "Champion: analytics leaders whose dashboards go stale",
+      "play": "Dashboards that are right by 8am",
+      "why": "They hear about it first when the numbers are late.",
+      "search": "Head or director of analytics or business intelligence; analytics managers",
+      "titles": ["analytics", "business intelligence", "data analyst"],
+      "match_functions": ["Data Analyst"],
+      "functions": ["Data Analyst"],
+      "exclude": ["engineer"],
+      "uncover": [
+        "Which report the business can't start the day without",
+        "How they find out that data is late"
+      ],
+      "intro": "Hi {first}, analytics teams usually hear about late data from the people reading the dashboard. Tidewater flags it and fixes the run first. Which report at {company} can't be late?"
+    }
+  ],
+  "tools": [{"label": "Airflow", "slug": "airflow"}],
+  "examples": [{"name": "Dana Example", "company": "Example Corp"}]
+}
