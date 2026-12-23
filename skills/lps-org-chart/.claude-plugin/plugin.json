@@ -1,5 +1,0 @@
-{
-  "name": "lps-org-chart",
-  "description": "Type a person's name and a company and get an in-depth org chart, read against one company's ICP: who they likely report to, their team, the rest of the buying group, where to start and what to say. Adds notes from past calls in Granola, Fireflies, Zoom or Gong when there are any. Works alone or as the Org charts tab of lps-account-brief.",
-  "version": "1.0.0"
-}

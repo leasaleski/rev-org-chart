@@ -1,5 +1,5 @@
 /* Org chart box: type a name and a company, get that company's buying group against one
-   vendor's ICP. Same code on the standalone page and inside lps-account-brief.
+   vendor's ICP. Same code on the standalone page and inside rev-account-brief.
    OrgChartBox.mount(el, DATA, hooks) — DATA comes from orgchart.py build. */
 window.OrgChartBox = (() => {
   const REASON = "Build an ICP-based org chart around one person";
@@ -315,7 +315,7 @@ ${list.map((m, i) => `=== MEETING ${i + 1}: ${m.title} (${m.date})\n${m.text}`).
   }
 
   function trouble(e, DATA, name, company) {
-    const cmd = `/lps-org-chart ${name}, ${company}`;
+    const cmd = `/rev-org-chart ${name}, ${company}`;
     const S = DATA.connector || "Sumble", m = {
       no_connector: `Live charts run on the claude.ai version of this page, with ${S} connected.`,
       no_company: `Sumble doesn't know a company called ${company}. Try its website, such as acme.com.`,

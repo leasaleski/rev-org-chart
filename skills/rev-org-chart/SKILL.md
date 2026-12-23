@@ -1,13 +1,13 @@
 ---
-name: lps-org-chart
-description: "Build an org chart box for one company: type a person's name and their company and get an in-depth org chart read against THAT company's ICP. Shows who the person likely reports to, their team, the rest of the buying group by type of buyer, where to start, why each person matters, what to find out and an opening line. Adds notes from past calls in Granola, Fireflies, Zoom or Gong when there are any, and nothing when there are none. Works on its own or as the Org charts tab of lps-account-brief. For Sumble customers and prospects; a Sumble rep running it says which account it is for. Use for /lps-org-chart, build an org chart for {person} at {company}, map the buying committee or stakeholders at {company}, who does {person} report to, or add org charts to my brief."
+name: rev-org-chart
+description: "Build an org chart box for one company: type a person's name and their company and get an in-depth org chart read against THAT company's ICP. Shows who the person likely reports to, their team, the rest of the buying group by type of buyer, where to start, why each person matters, what to find out and an opening line. Adds notes from past calls in Granola, Fireflies, Zoom or Gong when there are any, and nothing when there are none. Works on its own or as the Org charts tab of rev-account-brief. For Sumble customers and prospects; a Sumble rep running it says which account it is for. Use for /rev-org-chart, build an org chart for {person} at {company}, map the buying committee or stakeholders at {company}, who does {person} report to, or add org charts to my brief."
 ---
 
-# LPS org chart
+# Rev org chart
 
 Input: the **company** the box is for, and its website. Optional: people to chart.
 Output: a **Sumble × {company}** page with one box. Type any name and company, and the chart
-comes back read against {company}'s ICP. `lps-account-brief` shows the same box on its Org
+comes back read against {company}'s ICP. `rev-account-brief` shows the same box on its Org
 charts tab. It goes deeper than the short org chart in a deep dive.
 
 Write to the user in plain language, one line per update.
@@ -141,7 +141,7 @@ adds an Org charts tab. If the brief is already built, add it:
 python3 {brief_skill_dir}/scripts/brief.py attach --page sumble_brief/{slug}/sumble-brief.html
 ```
 
-This needs `lps-account-brief` 1.5.0 or later. If it is older, ask the user to update it.
+This needs `rev-account-brief` 1.5.0 or later. If it is older, ask the user to update it.
 
 **On its own.** Publish `{work}/orgchart.html` as an artifact, `index.html`.
 
